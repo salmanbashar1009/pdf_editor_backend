@@ -1,5 +1,7 @@
 """FastAPI application factory for the PDF Editor backend."""
 
+import shared.transport
+import shared.session
 from fastapi import FastAPI
 
 from app.core.config import get_settings
